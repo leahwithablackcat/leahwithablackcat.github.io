@@ -1,1041 +1,224 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Leah Wilson-Duff | Product & Data</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐱</text></svg>">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leah Wilson-Duff · AI platform product manager</title>
+<meta name="description" content="Leah Wilson-Duff is an AI platform product manager in Madison, WI. She started Blackbaud's AI Platform from scratch.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐱</text></svg>">
+<meta property="og:title" content="Leah Wilson-Duff · AI platform product manager">
+<meta property="og:description" content="Leah Wilson-Duff is an AI platform product manager in Madison, WI. She started Blackbaud's AI Platform from scratch.">
+<meta property="og:url" content="https://leahduff.net/">
+<link rel="canonical" href="https://leahduff.net/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="noise-overlay"></div>
-    
-    <!-- Navigation -->
-    <nav class="main-nav">
-        <div class="nav-container">
-            <div class="logo">
-                <span class="pixel-icon">👾</span>
-                <span class="logo-text">LWD</span>
-            </div>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#work">Work</a></li>
-                <li><a href="#app">App</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#resume">Resume</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" class="defs" aria-hidden="true">
+  <symbol id="cat" viewBox="0 0 12 11" shape-rendering="crispEdges">
+    <g fill="#1f1d2b">
+      <rect x="2" y="0" width="1" height="2"/><rect x="9" y="0" width="1" height="2"/>
+      <rect x="3" y="1" width="1" height="1"/><rect x="8" y="1" width="1" height="1"/>
+      <rect x="2" y="2" width="8" height="4"/><rect x="3" y="6" width="6" height="1"/>
+      <rect x="2" y="7" width="8" height="3"/><rect x="10" y="8" width="1" height="2"/>
+      <rect x="11" y="6" width="1" height="3"/>
+    </g>
+    <rect x="4" y="3" width="1" height="1" fill="#9edebc"/><rect x="7" y="3" width="1" height="1" fill="#9edebc"/>
+  </symbol>
+</svg>
+
+<header class="wrap site-nav">
+  <a class="brand" href="#top">~/leahwithablackcat</a>
+  <nav aria-label="Main">
+    <a href="#platform">platform</a>
+    <a href="#built">built by me</a>
+    <a href="resume.pdf">resume</a>
+    <a href="#contact">contact</a>
+  </nav>
+</header>
+
+<main id="main" class="wrap">
+
+  <!-- Hero -->
+  <section id="top" class="window hero-window" aria-labelledby="hero-name">
+    <div class="titlebar" aria-hidden="true"><i></i><i></i><i></i><span>hello.txt</span></div>
+    <div class="hero">
+      <div>
+        <h1 id="hero-name">Leah <span class="nowrap">Wilson-Duff</span></h1>
+        <p class="tag">AI platform product manager</p>
+        <p class="lede">I build the shared foundation other teams ship AI on. At Blackbaud I started the AI Platform from scratch and made it the one path every LLM call in the company takes, from the gateway and agents to MCP connectors for Claude, ChatGPT and Copilot.</p>
+        <p class="status"><b aria-hidden="true">●</b> open to Principal PM roles · remote or Madison, WI</p>
+        <div class="buttons">
+          <a class="btn primary" href="resume.pdf">resume.pdf</a>
+          <a class="btn" href="https://www.linkedin.com/in/leahwilsonduff/">linkedin</a>
+          <a class="btn" href="mailto:messengerbags@gmail.com">email</a>
         </div>
-    </nav>
+      </div>
+      <figure class="portrait">
+        <button type="button" class="swap" aria-label="Swap portraits">
+          <img class="photo is-shown" src="images/leah-photo.webp" width="560" height="560" alt="Leah Wilson-Duff">
+          <img class="pixel" src="images/leah-pixel.webp" width="600" height="900" alt="Pixel-art portrait of Leah holding a mug" aria-hidden="true">
+        </button>
+        <figcaption>leah.jpg</figcaption>
+      </figure>
+    </div>
+  </section>
 
-    <!-- Hero Section -->
-    <section class="hero-section">
-        <div class="hero-content">
-            <div class="hero-text">
-                <h1 class="glitch" data-text="Leah Wilson-Duff">Leah Wilson-Duff</h1>
-                <div class="hero-subtitle">
-                    <span class="typing-text">Production, Product and Data!</span>
-                </div>
-                <p class="hero-tagline">Data-driven decisions with a human heart</p>
-                <div class="hero-links">
-                    <button id="resumeBtn" class="btn btn-primary">📄 My Resume</button>
-                    <button id="surpriseBtn" class="btn btn-secondary">🎲 Surprise Me!</button>
-                </div>
-            </div>
-            <div class="hero-image">
-                <div class="pixel-frame">
-                    <img src="images/headshot.jpg" alt="Leah Wilson-Duff">
-                </div>
-            </div>
+  <section class="stats" aria-label="2026 in numbers">
+    <div class="stat"><b>6.6M</b><span>AI requests through the platform in 2026</span></div>
+    <div class="stat"><b>213</b><span>tools from 14 systems in one catalog</span></div>
+    <div class="stat"><b>166K</b><span>MCP tool calls in 60 days</span></div>
+  </section>
+
+  <!-- Platform: follow one request -->
+  <section id="platform" class="window" aria-labelledby="platform-title">
+    <div class="titlebar" aria-hidden="true"><i></i><i></i><i></i><span>follow_one_request.log</span></div>
+    <div class="platform">
+      <div class="platform-intro">
+        <p class="kicker">the platform</p>
+        <h2 id="platform-title">Follow one request</h2>
+        <blockquote>
+          <p>"We'd ship something that sounded small and kinda plumbing-shaped, and then product teams across Blackbaud would go and build real things on top of it."</p>
+        </blockquote>
+        <p>Platform work is easiest to see from inside a single request. Here's everything that happens when someone at a nonprofit asks Blackbaud's AI a question, and the piece of it my team built at each stop.</p>
+      </div>
+
+      <ol class="journey">
+        <li class="stop">
+          <span class="node" aria-hidden="true"></span>
+          <p class="step">01 · ask</p>
+          <h3>Someone asks a question</h3>
+          <p>They ask in Blackbaud AI Chat inside Raiser's Edge NXT or Financial Edge NXT, or from Claude, ChatGPT or Microsoft 365 Copilot through Blackbaud's connectors.</p>
+          <span class="chip">about 7 chats became 1</span>
+        </li>
+        <li class="stop">
+          <span class="node" aria-hidden="true"></span>
+          <p class="step">02 · gateway</p>
+          <h3>It goes through one gateway</h3>
+          <p>Every LLM call at Blackbaud, internal or customer-facing, goes through a gateway service my team built. Product teams get one front door for models and don't each wire up their own.</p>
+          <span class="chip">6.6M requests in 2026, up about 6x</span>
+        </li>
+        <li class="stop databricks">
+          <span class="node" aria-hidden="true"></span>
+          <p class="step">03 · databricks</p>
+          <h3>Databricks writes it down</h3>
+          <p>The model call runs through the Databricks Unity AI Gateway, and every request and response lands in Unity Catalog inference tables for monitoring, evaluation and audit.</p>
+          <span class="chip">Unity AI Gateway + inference tables</span>
+        </li>
+        <li class="stop">
+          <span class="node" aria-hidden="true"></span>
+          <p class="step">04 · tools</p>
+          <h3>It picks the right tools</h3>
+          <p>Tools live in one catalog. A product team registers a tool, backs it with evaluations and promotes it, and it shows up in AI Chat and every connector at once, served over the MCP Gateway.</p>
+          <span class="chip">213 tools from 14 systems</span>
+        </li>
+        <li class="stop">
+          <span class="node" aria-hidden="true"></span>
+          <p class="step">05 · agents</p>
+          <h3>Agents take the long jobs</h3>
+          <p>Bigger work runs as agents on Microsoft Foundry, with Temporal keeping long workflows on track. We took it from one region to four so Blackbaud's fundraising agent could launch internationally.</p>
+          <span class="chip">171K agent runs in 60 days</span>
+        </li>
+        <li class="stop">
+          <span class="node" aria-hidden="true"></span>
+          <p class="step">06 · guardrails</p>
+          <h3>Guardrails leave a record</h3>
+          <p>Every tool passed its evaluations before it reached production, and production model calls leave an evidence record. These are the first responsible-AI controls, aligned to the NIST AI RMF.</p>
+          <span class="chip">NIST AI RMF</span>
+        </li>
+        <li class="stop">
+          <span class="node" aria-hidden="true"></span>
+          <p class="step">07 · answer</p>
+          <h3>The answer comes back</h3>
+          <p>The person gets an answer they can act on, and if the AI is about to change anything in their data, it asks first.</p>
+          <span class="chip">166K MCP tool calls in 60 days</span>
+        </li>
+      </ol>
+    </div>
+
+    <div class="public">
+      <p class="kicker">see it in public</p>
+      <ul>
+        <li><a href="https://webfiles-sc1.blackbaud.com/files/support/helpfiles/fe/content/fe-bb-ai-chat.html">Blackbaud AI Chat</a></li>
+        <li><a href="https://claude.com/connectors/blackbaud">Blackbaud in Claude's connector directory</a></li>
+        <li><a href="https://www.webull.com/news/16018745801253888">The ChatGPT connector</a></li>
+        <li><a href="https://finviz.com/news/379946/blackbaud-increases-flexibility-to-access-fundraising-intelligence-as-raisers-edge-nxt-integrates-with-microsoft-365-copilot">The Microsoft 365 Copilot agent</a></li>
+        <li><a href="https://www.blackbaud.com/newsroom/article/big-tech-power-purpose-built-for-social-impact-how-blackbaud-is-leveraging-databricks-to-drive-smarter-faster-ai">Blackbaud and Databricks</a></li>
+        <li><a href="https://www.blackbaud.com/ai">Blackbaud's approach to AI</a></li>
+      </ul>
+    </div>
+  </section>
+
+
+  <!-- Side projects -->
+  <section id="built" class="section" aria-labelledby="built-title">
+    <p class="kicker">built by me</p>
+    <h2 id="built-title">I build with this stuff at home too</h2>
+    <div class="cards two">
+      <article class="window small">
+        <div class="titlebar" aria-hidden="true"><i></i><i></i><i></i><span>mcp-gateway</span></div>
+        <div class="card-body">
+          <h3>My own MCP gateway</h3>
+          <p>A remote MCP server on my home server, so Claude can use my own tools from any device.</p>
         </div>
-        <div class="scroll-indicator">
-            <span>Scroll Down</span>
-            <i class="fas fa-chevron-down"></i>
+      </article>
+      <article class="window small">
+        <div class="titlebar" aria-hidden="true"><i></i><i></i><i></i><span>tsundoku</span></div>
+        <div class="card-body">
+          <h3>Tsundoku (積ん読)</h3>
+          <p>My someday list. I tell Claude about a show or a restaurant, it looks the thing up and files it, and it checks back when something I'm waiting on comes out.</p>
         </div>
-    </section>
+      </article>
+    </div>
+  </section>
 
-    <!-- About Section -->
-    <section id="about" class="about-section">
-        <div class="section-header">
-            <h2>About Me</h2>
-            <div class="pixel-divider"></div>
-        </div>
-        <div class="about-content">
-            <div class="polaroid">
-                <img src="images/aime-pixel-art.png" alt="Aime Pixel Art">
-                <div class="polaroid-caption">Hello there!</div>
-            </div>
-            <div class="about-text">
-                <div class="terminal">
-                    <div class="terminal-header">
-                        <span class="terminal-button"></span>
-                        <span class="terminal-button"></span>
-                        <span class="terminal-button"></span>
-                        <span class="terminal-title">about.txt</span>
-                    </div>
-                    <div class="terminal-body">
-                        <p><span class="terminal-prompt">$</span> <span class="terminal-command">cat about.txt</span></p>
-                        <p class="terminal-output">I'm a <span class="highlight">people-first, empathy and thoughtfulness driven</span> Product Manager and Product Analyst with <span class="highlight">10+ years experience in mobile apps, web and ad tech</span> across multiple industries.</p>
-                        <p class="terminal-output">I also have a background in data analysis and visualization, helping teams make better decisions through data insights.</p>
-                        <p class="terminal-output">This portfolio showcases some of my work and interests. Feel free to reach out if you'd like to connect!</p>
-                        <p><span class="terminal-prompt">$</span> <span class="terminal-command blink">_</span></p>
-                    </div>
-                </div>
-                <div class="contact-info">
-                    <a href="mailto:leah@leahduff.net" class="contact-link">
-                        <i class="fas fa-envelope"></i> leah@leahduff.net
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- Earlier work -->
+  <section id="before" class="window" aria-labelledby="before-title">
+    <div class="titlebar" aria-hidden="true"><i></i><i></i><i></i><span>history.txt</span></div>
+    <div class="history">
+      <h2 id="before-title">Before Blackbaud</h2>
+      <ol class="roles">
+        <li>
+          <span class="years">2024–2025</span>
+          <div><h3>ZoomInfo <span>Senior Product Manager</span></h3>
+          <p>Product manager for zoominfo.com. Led its move to Contentful and set up its experimentation and conversion tracking. Also helped the website team adopt a product operating model.</p></div>
+        </li>
+        <li>
+          <span class="years">2019–2023</span>
+          <div><h3>EF Go Ahead Tours <span>Product Manager</span></h3>
+          <p>Owned ecommerce on web and mobile and grew purchases 3 to 5x. Created Tour Match, which converted 10x better.</p></div>
+        </li>
+        <li>
+          <span class="years">2013–2019</span>
+          <div><h3>Schurz Communications <span>Audience and Digital Product Manager</span></h3>
+          <p>Ran digital product across more than 20 newspaper and TV sites.</p></div>
+        </li>
+      </ol>
+      <p class="more-link"><a href="resume.pdf">The whole story is on my resume (PDF) →</a></p>
+    </div>
+  </section>
 
-    <!-- Work Section -->
-    <section id="work" class="work-section">
-        <div class="section-header">
-            <h2>Featured Work</h2>
-            <p class="section-subheader"><a href="https://goaheadtours.com" target="_blank">goaheadtours.com</a> & <a href="https://efultimatebreak.com" target="_blank">efultimatebreak.com</a> & <a href="https://zoominfo.com" target="_blank">zoominfo.com</a></p>
-            <div class="pixel-divider"></div>
-        </div>
-        
-        <div class="notebook">
-            <div class="notebook-tabs">
-                <button class="tab-btn active" data-tab="tab1">Trip Builder</button>
-                <button class="tab-btn" data-tab="tab2">Tour Match</button>
-                <button class="tab-btn" data-tab="tab3">Deals Filters</button>
-                <button class="tab-btn" data-tab="tab4">Pricing Redesign</button>
-                <button class="tab-btn" data-tab="tab5">GA4 Analytics</button>
-            </div>
-            
-            <div class="notebook-content">
-                <div id="tab1" class="tab-content active">
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Conversion Tools: <span class="subtitle">"Trip Builder"</span></h3>
-                        </div>
-                        <div class="project-body">
-                            <div class="project-image">
-                                <img src="images/projects/tripbuilder.png" alt="Trip Builder Conversion Tool">
-                            </div>
-                            <div class="project-description">
-                                <p>We iterated time, time and time again on this key conversion tool for us, each time me diving deep into the data and user journeys, and each time coordinating with engineers to understand how far we can push our booking API for more and more personalization.</p>
-                                <div class="project-stats">
-                                    <div class="stat-item">
-                                        <span class="stat-value">2+</span>
-                                        <span class="stat-label">Points of conversion per iteration</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div id="tab2" class="tab-content">
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Product Discovery: <span class="subtitle">"Tour Match"</span></h3>
-                        </div>
-                        <div class="project-body">
-                            <div class="project-image">
-                                <img src="images/projects/tourmatch.png" alt="Tour Match Product Discovery Feature">
-                            </div>
-                            <div class="project-description">
-                                <p>I absolutely LOVED this feature. My brain child from start to finish, we solved the problem of trying to match users to one of more than 200 unique products, many of which were very, very similar to new customers. Plugged into multiple systems and required a full stakeholder alignment across sales, marketing, engineering and inventory.</p>
-                                <div class="project-stats">
-                                    <div class="stat-item">
-                                        <span class="stat-value">10x</span>
-                                        <span class="stat-label">Increased conversions for users</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div id="tab3" class="tab-content">
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Product Discovery: <span class="subtitle">Deals Filters</span></h3>
-                        </div>
-                        <div class="project-body">
-                            <div class="project-image">
-                                <img src="images/projects/dealsfilters.png" alt="Deals Filters Optimization">
-                            </div>
-                            <div class="project-description">
-                                <p>A case of experimentation design and iteration, the features on these product discovery deals pages were underperforming like we would like. I worked to isolate variables from within the data and ran A/B and multivariate tests using Optimizely to test towards really wonderful enhancements to the user experience.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div id="tab4" class="tab-content">
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>UX Strategy: <span class="subtitle">Pricing Page Redesign</span></h3>
-                        </div>
-                        <div class="project-body">
-                            <div class="project-image">
-                                <div class="before-after-slider" id="pricingSlider">
-                                    <div class="slider-container">
-                                        <div class="before-image">
-                                            <img src="images/projects/pricingold.png" alt="Pricing Page Before Redesign">
-                                            <div class="image-label before-label">Before</div>
-                                        </div>
-                                        <div class="after-image">
-                                            <img src="images/projects/pricingnew.png" alt="Pricing Page After Redesign">
-                                            <div class="image-label after-label">After</div>
-                                        </div>
-                                        <div class="slider-handle" id="sliderHandle">
-                                            <div class="handle-line"></div>
-                                            <div class="handle-circle">
-                                                <i class="fas fa-arrows-alt-h"></i>
-                                            </div>
-                                            <div class="handle-line"></div>
-                                        </div>
-                                        <div class="slider-instruction">Drag to compare</div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="project-description">
-                                <p>Complete /pricing page overhaul with modern branding, G2 social proof, and animated testimonials. Redesigned to better align with SMB and enterprise-level customer needs, emphasizing transparency and self-service evaluation process.</p>
-                                <div class="project-stats">
-                                    <div class="stat-item">
-                                        <span class="stat-value">Enhanced</span>
-                                        <span class="stat-label">Market positioning and user engagement</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div id="tab5" class="tab-content">
-                    <div class="project-card">
-                        <div class="project-header">
-                            <h3>Analytics Framework: <span class="subtitle">GA4 & Event Schema</span></h3>
-                        </div>
-                        <div class="project-body">
-                            <div class="project-image">
-                                <img src="images/projects/ga4data.png" alt="GA4 Analytics Framework Dashboard">
-                            </div>
-                            <div class="project-description">
-                                <p>Built entire GA4 event schema from scratch and created OBJECT.ACTION framework. This was entirely new to ZI—before this there was no microconversion tracking. Enabled data-driven decisions across leadership and provided comprehensive tracking of key user interactions.</p>
-                                <div class="project-stats">
-                                    <div class="stat-item">
-                                        <span class="stat-value">First-Ever</span>
-                                        <span class="stat-label">Microconversion tracking at ZoomInfo</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- Contact -->
+  <section id="contact" class="section contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Say hi</h2>
+    <p>I'm looking for a Principal PM role in AI platform or AI product, remote or in Madison, WI. Email is the fastest way to reach me.</p>
+    <div class="buttons">
+      <a class="btn primary" href="mailto:messengerbags@gmail.com">messengerbags@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/leahwilsonduff/">linkedin</a>
+      <a class="btn" href="resume.pdf">resume.pdf</a>
+    </div>
+  </section>
+</main>
 
-    <!-- App Section -->
-    <section id="app" class="app-section">
-        <div class="section-header">
-            <h2>Go Ahead Tours Mobile App</h2>
-            <div class="pixel-divider"></div>
-        </div>
-        
-        <div class="app-showcase">
-            <div class="vintage-device">
-                <div class="device-frame">
-                    <div class="device-screen">
-                        <div class="app-slider">
-                            <div class="app-slide active">
-                                <img src="images/app-slider/app1.png" alt="Go Ahead Tours App - Home Screen">
-                            </div>
-                            <div class="app-slide">
-                                <img src="images/app-slider/app2.png" alt="Go Ahead Tours App - Trip Details">
-                            </div>
-                            <div class="app-slide">
-                                <img src="images/app-slider/app3.png" alt="Go Ahead Tours App - Booking Flow">
-                            </div>
-                            <div class="app-slide">
-                                <img src="images/app-slider/app4.png" alt="Go Ahead Tours App - User Profile">
-                            </div>
-                        </div>
-                        <div class="slider-controls">
-                            <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
-                            <div class="slider-dots">
-                                <span class="dot active" data-slide="0"></span>
-                                <span class="dot" data-slide="1"></span>
-                                <span class="dot" data-slide="2"></span>
-                                <span class="dot" data-slide="3"></span>
-                            </div>
-                            <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="app-info">
-                <div class="sticky-note">
-                    <div class="note-content">
-                        <p>I was a key part of the launch team for a best-in-class B2C travel app, including stakeholder alignment, research, data architecture and post-launch documentation, training, monitoring and iteration.</p>
-                        <p>Continued user behavior monitoring and rolling iterations were amongst the rewarding parts of my career!</p>
-                    </div>
-                </div>
-                
-                <div class="app-stats">
-                    <div class="stat-card">
-                        <div class="stat-icon"><i class="fas fa-star"></i></div>
-                        <div class="stat-value">4.8</div>
-                        <div class="stat-label">App Store Rating</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-icon"><i class="fas fa-user"></i></div>
-                        <div class="stat-value">12+</div>
-                        <div class="stat-label">Years Old</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-icon"><i class="fas fa-plane"></i></div>
-                        <div class="stat-value">Travel</div>
-                        <div class="stat-label">Category</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<footer class="wrap footer">
+  <svg class="cat" viewBox="0 0 12 11" aria-hidden="true"><use href="#cat"/></svg>
+  <span>Leah Wilson-Duff · Madison, WI</span>
+</footer>
 
-    <!-- CMS Migration Section -->
-    <section id="cms" class="cms-section">
-        <div class="section-header">
-            <h2>CMS Migration Initiative</h2>
-            <p class="section-subheader">WordPress to Contentful Transition</p>
-            <div class="pixel-divider"></div>
-        </div>
-        
-        <div class="cms-showcase">
-            <div class="migration-visual">
-                <div class="cms-card old-cms">
-                    <div class="cms-icon">📄</div>
-                    <h3>WordPress</h3>
-                    <p>Legacy CMS</p>
-                </div>
-                <div class="migration-arrow">
-                    <i class="fas fa-arrow-right"></i>
-                </div>
-                <div class="cms-card new-cms">
-                    <div class="cms-icon">🚀</div>
-                    <h3>Contentful</h3>
-                    <p>Headless CMS</p>
-                </div>
-            </div>
-            
-            <div class="cms-info">
-                <div class="sticky-note cms-note">
-                    <div class="note-content">
-                        <p>Spearheading the transition to a headless CMS, balancing technical feasibility with empowering marketers through a flexible content platform.</p>
-                        <p>Built an eight-phase PMM autonomy framework enabling Marketing teams to author and publish pages end-to-end without engineering support.</p>
-                    </div>
-                </div>
-                
-                <div class="cms-stats">
-                    <div class="stat-card">
-                        <div class="stat-icon"><i class="fas fa-users"></i></div>
-                        <div class="stat-value">PMM</div>
-                        <div class="stat-label">Autonomy Framework</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-icon"><i class="fas fa-calendar"></i></div>
-                        <div class="stat-value">Q1 2025</div>
-                        <div class="stat-label">Launch Target</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-icon"><i class="fas fa-cogs"></i></div>
-                        <div class="stat-value">Enterprise</div>
-                        <div class="stat-label">CMS Strategy</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills-section">
-        <div class="section-header">
-            <h2>Skills & Expertise</h2>
-            <div class="pixel-divider"></div>
-        </div>
-        
-        <div class="skills-terminal">
-            <div class="terminal-header">
-                <span class="terminal-button"></span>
-                <span class="terminal-button"></span>
-                <span class="terminal-button"></span>
-                <span class="terminal-title">skills.sh</span>
-            </div>
-            <div class="terminal-body">
-                <p><span class="terminal-prompt">$</span> <span class="terminal-command">./skills.sh --list-all</span></p>
-                <div class="skills-grid">
-                    <div class="skill-category">
-                        <p class="category-title">Product Management</p>
-                        <ul class="skill-list">
-                            <li><span class="skill-bar" style="width: 95%"></span>User Research & Testing</li>
-                            <li><span class="skill-bar" style="width: 90%"></span>Product Strategy</li>
-                            <li><span class="skill-bar" style="width: 92%"></span>Roadmap Planning</li>
-                            <li><span class="skill-bar" style="width: 88%"></span>Stakeholder Management</li>
-                            <li><span class="skill-bar" style="width: 85%"></span>Agile Methodologies</li>
-                        </ul>
-                    </div>
-                    <div class="skill-category">
-                        <p class="category-title">Data Analysis</p>
-                        <ul class="skill-list">
-                            <li><span class="skill-bar" style="width: 92%"></span>A/B Testing</li>
-                            <li><span class="skill-bar" style="width: 88%"></span>Data Visualization</li>
-                            <li><span class="skill-bar" style="width: 90%"></span>User Behavior Analysis</li>
-                            <li><span class="skill-bar" style="width: 94%"></span>Conversion Optimization</li>
-                            <li><span class="skill-bar" style="width: 86%"></span>Performance Metrics</li>
-                        </ul>
-                    </div>
-                    <div class="skill-category">
-                        <p class="category-title">Technical Skills</p>
-                        <ul class="skill-list">
-                            <li><span class="skill-bar" style="width: 82%"></span>API Integration</li>
-                            <li><span class="skill-bar" style="width: 78%"></span>SQL</li>
-                            <li><span class="skill-bar" style="width: 88%"></span>Product Analytics Tools</li>
-                            <li><span class="skill-bar" style="width: 85%"></span>Prototyping</li>
-                            <li><span class="skill-bar" style="width: 90%"></span>Technical Documentation</li>
-                            <li><span class="skill-bar" style="width: 87%"></span>AI/LLM Integration</li>
-                            <li><span class="skill-bar" style="width: 89%"></span>AI-Assisted Prototyping</li>
-                            <li><span class="skill-bar" style="width: 93%"></span>Engineering Collaboration</li>
-                        </ul>
-                    </div>
-                </div>
-                <p><span class="terminal-prompt">$</span> <span class="terminal-command blink">_</span></p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Resume Section (Retro Computer Interface) -->
-    <section id="resume" class="resume-section">
-        <div class="section-header">
-            <h2>System Files</h2>
-            <div class="pixel-divider"></div>
-        </div>
-        
-        <div class="retro-computer">
-            <div class="computer-monitor">
-                <div class="monitor-frame">
-                    <div class="monitor-screen">
-                        <div class="boot-sequence" id="bootSequence">
-                            <div class="boot-line">LEAH-OS v2.5 BOOTING...</div>
-                            <div class="boot-line">Loading system files...</div>
-                            <div class="boot-line">Initializing resume.exe...</div>
-                            <div class="boot-line">Ready.</div>
-                        </div>
-                        
-                        <div class="desktop" id="desktop" style="display: none;">
-                            <div class="desktop-header">
-                                <div class="window-controls">
-                                    <span class="control-btn minimize">─</span>
-                                    <span class="control-btn maximize">□</span>
-                                    <span class="control-btn close">×</span>
-                                </div>
-                                <div class="window-title">📁 RESUME.EXE - Leah Wilson-Duff</div>
-                            </div>
-                            
-                            <div class="desktop-content">
-                                <div class="file-explorer">
-                                    <div class="file-tree">
-                                        <div class="folder-item active" data-file="summary">
-                                            <span class="folder-icon">📄</span> SUMMARY.TXT
-                                        </div>
-                                        <div class="folder-item" data-file="experience">
-                                            <span class="folder-icon">💼</span> EXPERIENCE.DAT
-                                        </div>
-                                        <div class="folder-item" data-file="skills-file">
-                                            <span class="folder-icon">⚡</span> SKILLS.SYS
-                                        </div>
-                                    </div>
-                                    
-                                    <div class="file-viewer">
-                                        <div class="file-content active" id="summary">
-                                            <div class="file-header">
-                                                <span class="file-path">C:\LEAH\RESUME\SUMMARY.TXT</span>
-                                                <span class="file-size">2.1KB</span>
-                                            </div>
-                                            <div class="file-text">
-                                                <div class="ascii-art">
-╔══════════════════════════════════════════════════════════════╗
-║                    LEAH WILSON-DUFF                         ║
-║              Senior Product Manager & Data Analyst          ║
-╚══════════════════════════════════════════════════════════════╝
-                                                </div>
-                                                <p class="retro-text">
-                                                    <span class="cursor-line">></span> CONTACT_INFO:<br>
-                                                    📧 leah@leahduff.net<br>
-                                                    🌐 leahduff.net<br><br>
-                                                    
-                                                    <span class="cursor-line">></span> PROFESSIONAL_SUMMARY:<br>
-                                                    People-first, empathy and thoughtfulness driven Product Manager 
-                                                    and Product Analyst with 10+ years experience in mobile apps, 
-                                                    web and ad tech across multiple industries. Proven track record 
-                                                    of building data-driven products that enhance user experience 
-                                                    and drive business growth.
-                                                </p>
-                                            </div>
-                                        </div>
-                                        
-                                        <div class="file-content" id="experience">
-                                            <div class="file-header">
-                                                <span class="file-path">C:\LEAH\RESUME\EXPERIENCE.DAT</span>
-                                                <span class="file-size">4.7KB</span>
-                                            </div>
-                                            <div class="file-text">
-                                                <div class="job-entry">
-                                                    <div class="job-title">
-                                                        <span class="cursor-line">></span> SENIOR_PRODUCT_MANAGER.exe
-                                                    </div>
-                                                    <div class="job-meta">
-                                                        Company: ZoomInfo | Duration: 2024 - Present
-                                                    </div>
-                                                    <div class="job-achievements">
-                                                        ▸ Built entire GA4 event schema from scratch - first-ever microconversion tracking at ZoomInfo<br>
-                                                        ▸ Spearheaded WordPress to Contentful CMS migration with Q1 2025 launch target<br>
-                                                        ▸ Led complete /pricing page redesign with modern branding and G2 social proof<br>
-                                                        ▸ Created PMM autonomy framework enabling Marketing teams to publish end-to-end
-                                                    </div>
-                                                </div>
-                                                
-                                                <div class="job-entry">
-                                                    <div class="job-title">
-                                                        <span class="cursor-line">></span> PRODUCT_MANAGER.exe
-                                                    </div>
-                                                    <div class="job-meta">
-                                                        Company: Go Ahead Tours | Duration: 2020 - 2024
-                                                    </div>
-                                                    <div class="job-achievements">
-                                                        ▸ Key launch team member for best-in-class B2C travel app (4.8 App Store rating)<br>
-                                                        ▸ Built Trip Builder conversion tool with 2+ points improvement per iteration<br>
-                                                        ▸ Created Tour Match product discovery feature - 10x increased conversions<br>
-                                                        ▸ Led A/B testing initiatives using Optimizely for deals page optimization
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        
-                                        <div class="file-content" id="skills-file">
-                                            <div class="file-header">
-                                                <span class="file-path">C:\LEAH\RESUME\SKILLS.SYS</span>
-                                                <span class="file-size">3.2KB</span>
-                                            </div>
-                                            <div class="file-text">
-                                                <div class="skill-category-retro">
-                                                    <div class="category-header">
-                                                        <span class="cursor-line">></span> PRODUCT_MANAGEMENT.dll
-                                                    </div>
-                                                    <div class="skill-bars">
-                                                        <div class="skill-item">User Research & Testing <span class="skill-level">[████████████████████] 95%</span></div>
-                                                        <div class="skill-item">Product Strategy <span class="skill-level">[██████████████████  ] 90%</span></div>
-                                                        <div class="skill-item">Roadmap Planning <span class="skill-level">[██████████████████▓ ] 92%</span></div>
-                                                        <div class="skill-item">Stakeholder Management <span class="skill-level">[█████████████████▓  ] 88%</span></div>
-                                                    </div>
-                                                </div>
-                                                
-                                                <div class="skill-category-retro">
-                                                    <div class="category-header">
-                                                        <span class="cursor-line">></span> DATA_ANALYTICS.dll
-                                                    </div>
-                                                    <div class="skill-bars">
-                                                        <div class="skill-item">A/B Testing <span class="skill-level">[██████████████████▓ ] 92%</span></div>
-                                                        <div class="skill-item">Data Visualization <span class="skill-level">[█████████████████▓  ] 88%</span></div>
-                                                        <div class="skill-item">Conversion Optimization <span class="skill-level">[████████████████████] 94%</span></div>
-                                                        <div class="skill-item">Performance Metrics <span class="skill-level">[█████████████████   ] 86%</span></div>
-                                                    </div>
-                                                </div>
-                                                
-                                                <div class="skill-category-retro">
-                                                    <div class="category-header">
-                                                        <span class="cursor-line">></span> TECHNICAL_SKILLS.dll
-                                                    </div>
-                                                    <div class="skill-bars">
-                                                        <div class="skill-item">AI/LLM Integration <span class="skill-level">[█████████████████▓  ] 87%</span></div>
-                                                        <div class="skill-item">API Integration <span class="skill-level">[████████████████▓   ] 82%</span></div>
-                                                        <div class="skill-item">SQL <span class="skill-level">[███████████████▓    ] 78%</span></div>
-                                                        <div class="skill-item">Engineering Collaboration <span class="skill-level">[██████████████████▓ ] 93%</span></div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        
-                                    </div>
-                                </div>
-                            </div>
-                            
-                            <div class="desktop-footer">
-                                <div class="status-bar">
-                                    <span class="status-item">💾 RESUME.EXE</span>
-                                    <span class="status-item">🔋 POWER: 100%</span>
-                                    <span class="status-item">📡 CONNECTED</span>
-                                    <span class="status-item">⏰ 2025-06-10</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="computer-base">
-                    <div class="power-button" id="powerButton">
-                        <div class="power-light"></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section">
-        <div class="section-header">
-            <h2>Get In Touch</h2>
-            <div class="pixel-divider"></div>
-        </div>
-        
-        <div class="contact-card">
-            <div class="contact-info">
-                <div class="contact-method">
-                    <i class="fas fa-envelope"></i>
-                    <a href="mailto:leah@leahduff.net">leah@leahduff.net</a>
-                </div>
-                <div class="contact-method">
-                    <i class="fas fa-gamepad"></i>
-                    <a href="https://www.twitch.tv/gamebeginnergirl" target="_blank">twitch.tv/gamebeginnergirl</a>
-                </div>
-                <div class="social-note">
-                    <p>I'm not on FB, Insta or X/Twitter so there's none of those icons here</p>
-                </div>
-            </div>
-            <div class="contact-message">
-                <p>I hope you're having a great day!</p>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <div class="footer-content">
-            <p>&copy; 2025 Leah Wilson-Duff. All rights reserved.</p>
-            <div class="scroll-top">
-                <a href="#" title="Scroll to top"><i class="fas fa-arrow-up"></i></a>
-            </div>
-        </div>
-    </footer>
-
-    <script>
-        // Typing effect for hero subtitle
-        const text = document.querySelector('.typing-text');
-        const originalText = text.textContent;
-        text.textContent = '';
-        
-        let i = 0;
-        function typeWriter() {
-            if (i < originalText.length) {
-                text.textContent += originalText.charAt(i);
-                i++;
-                setTimeout(typeWriter, 100);
-            }
-        }
-        
-        // Start typing animation when page loads
-        window.addEventListener('load', typeWriter);
-        
-        // Notebook tabs functionality
-        const tabBtns = document.querySelectorAll('.tab-btn');
-        const tabContents = document.querySelectorAll('.tab-content');
-        
-        tabBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                // Remove active class from all buttons and contents
-                tabBtns.forEach(b => b.classList.remove('active'));
-                tabContents.forEach(c => c.classList.remove('active'));
-                
-                // Add active class to clicked button and corresponding content
-                btn.classList.add('active');
-                const tabId = btn.getAttribute('data-tab');
-                document.getElementById(tabId).classList.add('active');
-            });
-        });
-        
-        // App slider functionality
-        const slides = document.querySelectorAll('.app-slide');
-        const dots = document.querySelectorAll('.dot');
-        const prevBtn = document.querySelector('.prev-btn');
-        const nextBtn = document.querySelector('.next-btn');
-        let currentSlide = 0;
-        
-        function showSlide(n) {
-            // Hide all slides
-            slides.forEach(slide => slide.classList.remove('active'));
-            dots.forEach(dot => dot.classList.remove('active'));
-            
-            // Show the selected slide
-            currentSlide = (n + slides.length) % slides.length;
-            slides[currentSlide].classList.add('active');
-            dots[currentSlide].classList.add('active');
-        }
-        
-        // Next/previous controls
-        prevBtn.addEventListener('click', () => {
-            showSlide(currentSlide - 1);
-        });
-        
-        nextBtn.addEventListener('click', () => {
-            showSlide(currentSlide + 1);
-        });
-        
-        // Dot controls
-        dots.forEach((dot, index) => {
-            dot.addEventListener('click', () => {
-                showSlide(index);
-            });
-        });
-        
-        // Auto-advance slides every 5 seconds
-        setInterval(() => {
-            showSlide(currentSlide + 1);
-        }, 5000);
-        
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('nav a, .scroll-top a').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                if (this.getAttribute('href').startsWith('#')) {
-                    e.preventDefault();
-                    
-                    const targetId = this.getAttribute('href');
-                    if (targetId === '#') {
-                        window.scrollTo({
-                            top: 0,
-                            behavior: 'smooth'
-                        });
-                    } else {
-                        const targetElement = document.querySelector(targetId);
-                        if (targetElement) {
-                            targetElement.scrollIntoView({
-                                behavior: 'smooth'
-                            });
-                        }
-                    }
-                }
-            });
-        });
-
-        // Surprise Me functionality
-        const surpriseBtn = document.getElementById('surpriseBtn');
-        const features = [
-            { name: 'Trip Builder', tab: 'tab1', description: 'I built this conversion tool that we iterated on time and time again!' },
-            { name: 'Tour Match', tab: 'tab2', description: 'I built this product discovery feature - my brain child from start to finish!' },
-            { name: 'Deals Filters', tab: 'tab3', description: 'I built these experimentation features to enhance the user experience!' },
-            { name: 'Pricing Page Redesign', tab: 'tab4', description: 'I built this complete pricing page overhaul with modern branding!' },
-            { name: 'GA4 Analytics Framework', tab: 'tab5', description: 'I built this entire event schema from scratch - first-ever at ZoomInfo!' },
-            { name: 'Go Ahead Tours Mobile App', section: 'app', description: 'I was a key part of the launch team for this best-in-class travel app!' },
-            { name: 'CMS Migration Initiative', section: 'cms', description: 'I\'m spearheading this WordPress to Contentful transition!' }
-        ];
-
-        surpriseBtn.addEventListener('click', () => {
-            // Create surprise modal
-            const modal = document.createElement('div');
-            modal.className = 'surprise-modal';
-            modal.innerHTML = `
-                <div class="surprise-content">
-                    <div class="surprise-header">
-                        <span class="surprise-icon">🎮</span>
-                        <h3>Rolling the dice...</h3>
-                    </div>
-                    <div class="surprise-dice">🎲</div>
-                    <div class="surprise-message">
-                        <p>Finding a cool feature to show you!</p>
-                    </div>
-                </div>
-            `;
-            document.body.appendChild(modal);
-
-            // Animate dice roll
-            const dice = modal.querySelector('.surprise-dice');
-            dice.style.animation = 'diceRoll 1.5s ease-in-out';
-
-            setTimeout(() => {
-                // Pick random feature
-                const randomFeature = features[Math.floor(Math.random() * features.length)];
-                
-                // Update modal content
-                modal.querySelector('.surprise-header h3').textContent = 'Feature Found!';
-                modal.querySelector('.surprise-dice').textContent = '✨';
-                modal.querySelector('.surprise-message').innerHTML = `
-                    <p><strong>${randomFeature.description}</strong></p>
-                    <button class="surprise-go-btn">Take me there! →</button>
-                `;
-
-                // Add click handler for "Take me there" button
-                modal.querySelector('.surprise-go-btn').addEventListener('click', () => {
-                    document.body.removeChild(modal);
-                    
-                    if (randomFeature.tab) {
-                        // Navigate to work section and activate tab
-                        document.getElementById('work').scrollIntoView({ behavior: 'smooth' });
-                        setTimeout(() => {
-                            // Activate the specific tab
-                            tabBtns.forEach(btn => btn.classList.remove('active'));
-                            tabContents.forEach(content => content.classList.remove('active'));
-                            
-                            const targetBtn = document.querySelector(`[data-tab="${randomFeature.tab}"]`);
-                            const targetContent = document.getElementById(randomFeature.tab);
-                            
-                            if (targetBtn && targetContent) {
-                                targetBtn.classList.add('active');
-                                targetContent.classList.add('active');
-                            }
-                        }, 500);
-                    } else if (randomFeature.section) {
-                        // Navigate to specific section
-                        document.getElementById(randomFeature.section).scrollIntoView({ behavior: 'smooth' });
-                    }
-                });
-
-                // Close modal when clicking outside
-                modal.addEventListener('click', (e) => {
-                    if (e.target === modal) {
-                        document.body.removeChild(modal);
-                    }
-                });
-            }, 1500);
-        });
-
-        // Resume Button Modal functionality
-        const resumeBtn = document.getElementById('resumeBtn');
-        
-        resumeBtn.addEventListener('click', () => {
-            // Create resume modal
-            const modal = document.createElement('div');
-            modal.className = 'resume-modal';
-            modal.innerHTML = `
-                <div class="resume-modal-content">
-                    <div class="resume-modal-header">
-                        <span class="resume-modal-icon">📄</span>
-                        <h3>How would you like to view my resume?</h3>
-                    </div>
-                    <div class="resume-modal-buttons">
-                        <button class="resume-modal-btn download-btn">
-                            <i class="fas fa-download"></i>
-                            Download PDF
-                        </button>
-                        <button class="resume-modal-btn view-btn">
-                            <i class="fas fa-eye"></i>
-                            View on Page
-                        </button>
-                    </div>
-                    <button class="resume-modal-close">×</button>
-                </div>
-            `;
-            document.body.appendChild(modal);
-
-            // Add click handlers
-            modal.querySelector('.download-btn').addEventListener('click', () => {
-                // Download the real resume PDF
-                const link = document.createElement('a');
-                link.href = 'resume.pdf';
-                link.download = 'Leah-Wilson-Duff-Resume.pdf';
-                link.click();
-                document.body.removeChild(modal);
-            });
-
-            modal.querySelector('.view-btn').addEventListener('click', () => {
-                document.body.removeChild(modal);
-                // Scroll to resume section and expand it
-                document.getElementById('resume').scrollIntoView({ behavior: 'smooth' });
-                setTimeout(() => {
-                    const resumeContent = document.getElementById('resumeContent');
-                    const resumeToggle = document.getElementById('resumeToggle');
-                    const arrow = resumeToggle.querySelector('.toggle-arrow');
-                    
-                    resumeContent.classList.remove('collapsed');
-                    arrow.textContent = '▲';
-                    resumeToggle.querySelector('.toggle-text').textContent = 'Hide My Resume';
-                }, 500);
-            });
-
-            modal.querySelector('.resume-modal-close').addEventListener('click', () => {
-                document.body.removeChild(modal);
-            });
-
-            // Close modal when clicking outside
-            modal.addEventListener('click', (e) => {
-                if (e.target === modal) {
-                    document.body.removeChild(modal);
-                }
-            });
-        });
-
-        // Retro Computer Resume functionality
-        const bootSequence = document.getElementById('bootSequence');
-        const desktop = document.getElementById('desktop');
-        const powerButton = document.getElementById('powerButton');
-        const folderItems = document.querySelectorAll('.folder-item');
-        const fileContents = document.querySelectorAll('.file-content');
-
-        // Boot sequence animation
-        function startBootSequence() {
-            bootSequence.style.display = 'flex';
-            desktop.style.display = 'none';
-            
-            setTimeout(() => {
-                bootSequence.style.display = 'none';
-                desktop.style.display = 'flex';
-            }, 4500); // Wait for all boot lines to appear
-        }
-
-        // Power button functionality
-        powerButton.addEventListener('click', () => {
-            startBootSequence();
-        });
-
-        // File navigation functionality
-        folderItems.forEach(item => {
-            item.addEventListener('click', () => {
-                // Remove active class from all items and contents
-                folderItems.forEach(folder => folder.classList.remove('active'));
-                fileContents.forEach(content => content.classList.remove('active'));
-                
-                // Add active class to clicked item
-                item.classList.add('active');
-                
-                // Show corresponding file content
-                const fileId = item.getAttribute('data-file');
-                const targetContent = document.getElementById(fileId);
-                console.log('Clicked file:', fileId, 'Target element:', targetContent);
-                if (targetContent) {
-                    targetContent.classList.add('active');
-                    console.log('Added active class to:', fileId);
-                }
-            });
-        });
-
-        // Auto-start boot sequence when scrolled into view
-        const resumeSection = document.getElementById('resume');
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting && entry.intersectionRatio > 0.5) {
-                    setTimeout(() => {
-                        startBootSequence();
-                    }, 1000); // Delay to make it feel more natural
-                    observer.unobserve(entry.target); // Only trigger once
-                }
-            });
-        }, { threshold: 0.5 });
-
-        observer.observe(resumeSection);
-
-        // Before/After Slider functionality
-        const pricingSlider = document.getElementById('pricingSlider');
-        if (pricingSlider) {
-            const sliderHandle = document.getElementById('sliderHandle');
-            const afterImage = pricingSlider.querySelector('.after-image');
-            const instruction = pricingSlider.querySelector('.slider-instruction');
-            let isDragging = false;
-
-            function updateSlider(percentage) {
-                // Clamp percentage between 0 and 100
-                percentage = Math.max(0, Math.min(100, percentage));
-                
-                // Update the clip-path of the after image
-                afterImage.style.clipPath = `inset(0 ${100 - percentage}% 0 0)`;
-                
-                // Update handle position
-                sliderHandle.style.left = `${percentage}%`;
-            }
-
-            function getPercentageFromEvent(e) {
-                const rect = pricingSlider.getBoundingClientRect();
-                const clientX = e.clientX || (e.touches && e.touches[0].clientX);
-                const x = clientX - rect.left;
-                return (x / rect.width) * 100;
-            }
-
-            // Mouse events
-            sliderHandle.addEventListener('mousedown', (e) => {
-                isDragging = true;
-                instruction.classList.add('hidden');
-                e.preventDefault();
-            });
-
-            document.addEventListener('mousemove', (e) => {
-                if (!isDragging) return;
-                const percentage = getPercentageFromEvent(e);
-                updateSlider(percentage);
-            });
-
-            document.addEventListener('mouseup', () => {
-                isDragging = false;
-            });
-
-            // Touch events for mobile
-            sliderHandle.addEventListener('touchstart', (e) => {
-                isDragging = true;
-                instruction.classList.add('hidden');
-                e.preventDefault();
-            });
-
-            document.addEventListener('touchmove', (e) => {
-                if (!isDragging) return;
-                const percentage = getPercentageFromEvent(e);
-                updateSlider(percentage);
-                e.preventDefault();
-            });
-
-            document.addEventListener('touchend', () => {
-                isDragging = false;
-            });
-
-            // Click anywhere on the slider to jump to that position
-            pricingSlider.addEventListener('click', (e) => {
-                if (e.target === sliderHandle || sliderHandle.contains(e.target)) return;
-                const percentage = getPercentageFromEvent(e);
-                updateSlider(percentage);
-                instruction.classList.add('hidden');
-            });
-
-            // Auto-demo animation when the pricing tab becomes active
-            const pricingTab = document.querySelector('[data-tab="tab4"]');
-            if (pricingTab) {
-                pricingTab.addEventListener('click', () => {
-                    setTimeout(() => {
-                        // Auto-animate the slider to show users it's interactive
-                        let progress = 50;
-                        const animateSlider = () => {
-                            progress += 15;
-                            if (progress > 80) progress = 20;
-                            updateSlider(progress);
-                            setTimeout(animateSlider, 1500);
-                        };
-                        
-                        // Start the demo animation after a short delay
-                        setTimeout(() => {
-                            if (!instruction.classList.contains('hidden')) {
-                                animateSlider();
-                            }
-                        }, 1000);
-                    }, 500);
-                });
-            }
-
-            // Hide instruction after first interaction
-            let hasInteracted = false;
-            const hideInstructionOnInteraction = () => {
-                if (!hasInteracted) {
-                    instruction.classList.add('hidden');
-                    hasInteracted = true;
-                }
-            };
-
-            sliderHandle.addEventListener('mousedown', hideInstructionOnInteraction);
-            sliderHandle.addEventListener('touchstart', hideInstructionOnInteraction);
-            pricingSlider.addEventListener('click', hideInstructionOnInteraction);
-        }
-    </script>
+<script src="script.js"></script>
 </body>
 </html>
