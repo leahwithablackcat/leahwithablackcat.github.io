@@ -169,6 +169,9 @@ blockquote p { margin: 0; color: var(--ink) !important; font: 500 15.5px/1.55 va
 
 .dg-panel { margin-top: 18px; padding: 28px 24px 22px; border: 2px dashed #c9cbe0; border-radius: 10px; background: #fcfcff; }
 .dg-caption { max-width: 44em; margin: 22px 0 0; font-size: 15.5px; color: var(--muted); }
+/* Each tab opens with what changed, then the diagram shows how. */
+.dg-outcome { margin: 0 0 34px; padding: 10px 16px 12px; border: 2px solid var(--ink); border-radius: 8px; background: var(--mint-soft); box-shadow: 3px 3px 0 var(--ink); font: 500 15.5px/1.5 var(--mono); }
+.dg-outcome b { display: block; margin-bottom: 2px; font: 600 12px var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--green); }
 
 .box { position: relative; padding: 10px 14px 12px; border: 2px solid var(--ink); border-radius: 8px; background: #fff; box-shadow: 3px 3px 0 var(--ink); }
 .box + .box { margin-top: 12px; }
