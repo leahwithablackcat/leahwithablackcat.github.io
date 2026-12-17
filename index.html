@@ -34,7 +34,7 @@
 <header class="wrap site-nav">
   <a class="brand" href="#top">~/leahwithablackcat</a>
   <nav aria-label="Main">
-    <a href="#platform">platform</a>
+    <a href="#diagrams">platform</a>
     <a href="#built">built by me</a>
     <a href="resume.pdf">resume</a>
     <a href="#contact">contact</a>
@@ -73,6 +73,134 @@
     <div class="stat"><b>6.6M</b><span>AI requests through the platform in 2026</span></div>
     <div class="stat"><b>213</b><span>tools from 14 systems in one catalog</span></div>
     <div class="stat"><b>166K</b><span>MCP tool calls in 60 days</span></div>
+  </section>
+
+  <!-- Platform diagrams: four tabs, one idea each -->
+  <section id="diagrams" class="window" aria-labelledby="diagrams-title">
+    <div class="titlebar" aria-hidden="true"><i></i><i></i><i></i><span>how_it_fits.txt</span></div>
+    <div class="dg">
+      <div class="dg-intro">
+        <p class="kicker">from above</p>
+        <h2 id="diagrams-title">How it all fits together</h2>
+        <p>Here's the platform from above, one idea per tab. Under it, you can follow a single request all the way through.</p>
+      </div>
+
+      <div class="dg-tabs" role="tablist" aria-label="Platform diagrams">
+        <button type="button" role="tab" id="tab-big" aria-controls="panel-big" aria-selected="true">big picture</button>
+        <button type="button" role="tab" id="tab-chat" aria-controls="panel-chat" aria-selected="false" tabindex="-1">one chat</button>
+        <button type="button" role="tab" id="tab-tool" aria-controls="panel-tool" aria-selected="false" tabindex="-1">a tool's life</button>
+        <button type="button" role="tab" id="tab-evidence" aria-controls="panel-evidence" aria-selected="false" tabindex="-1">evidence</button>
+      </div>
+
+      <div class="dg-panel" role="tabpanel" id="panel-big" aria-labelledby="tab-big">
+        <figure class="big">
+          <div class="col">
+            <p class="col-label">who's asking</p>
+            <div class="box"><h3>the chat</h3><p>inside every product</p></div>
+            <div class="box"><h3>outside assistants</h3><p class="chips"><span class="chip">Claude</span><span class="chip">ChatGPT</span><span class="chip">Copilot</span></p></div>
+            <div class="box"><h3>features and agents</h3><p>from teams all over Blackbaud</p></div>
+          </div>
+
+          <span class="wire" aria-hidden="true"></span>
+
+          <div class="col platform-box">
+            <p class="col-label">the platform</p>
+            <svg class="cat perched" viewBox="0 0 12 11" aria-hidden="true"><use href="#cat"/></svg>
+            <div class="box mint"><h3>model gateway</h3><p>one door for every model call, only for approved uses</p></div>
+            <div class="box blue"><h3>tool gateway</h3><p>every tool in one catalog, checked as the signed-in user</p><p class="chips"><span class="chip">MCP</span></p></div>
+            <div class="box yellow"><h3>agent runtime</h3><p>long jobs as workflows that survive a crash</p><p class="chips"><span class="chip">Temporal</span></p></div>
+          </div>
+
+          <span class="wire" aria-hidden="true"></span>
+
+          <div class="col">
+            <p class="col-label">where it goes</p>
+            <div class="box"><h3>models</h3><p>behind Databricks' AI gateway</p><p class="chips"><span class="chip">Microsoft Foundry</span></p></div>
+            <div class="box"><h3>product tools</h3><p>built by each team in its own service</p></div>
+          </div>
+
+          <div class="evidence">
+            <h3>evidence</h3>
+            <p>Every model call, tool call and click lands in one place, tied together by one conversation id.</p>
+            <p class="chips"><span class="chip">Databricks</span><span class="chip">NIST AI RMF</span></p>
+          </div>
+        </figure>
+        <p class="dg-caption">Every AI feature at Blackbaud went through these same doors, whether my team built it or another team did. So things like permissions and cost tracking got handled once, in one place, instead of every team building its own.</p>
+      </div>
+
+      <div class="dg-panel" role="tabpanel" id="panel-chat" aria-labelledby="tab-chat" hidden>
+        <figure class="ba">
+          <div>
+            <p class="col-label">before</p>
+            <div class="apps" role="img" aria-label="About seven separate product apps, each with its own chat and its own tools">
+              <div class="app"><span class="app-bar"><i></i><i></i><i></i></span><span class="bubble">chat</span><span class="app-tools">tools</span></div>
+              <div class="app"><span class="app-bar"><i></i><i></i><i></i></span><span class="bubble">chat</span><span class="app-tools">tools</span></div>
+              <div class="app"><span class="app-bar"><i></i><i></i><i></i></span><span class="bubble">chat</span><span class="app-tools">tools</span></div>
+              <div class="app"><span class="app-bar"><i></i><i></i><i></i></span><span class="bubble">chat</span><span class="app-tools">tools</span></div>
+              <div class="app"><span class="app-bar"><i></i><i></i><i></i></span><span class="bubble">chat</span><span class="app-tools">tools</span></div>
+              <div class="app"><span class="app-bar"><i></i><i></i><i></i></span><span class="bubble">chat</span><span class="app-tools">tools</span></div>
+              <div class="app"><span class="app-bar"><i></i><i></i><i></i></span><span class="bubble">chat</span><span class="app-tools">tools</span></div>
+            </div>
+            <p class="side-note">about seven product chats, each with its tools stuck inside its own app</p>
+          </div>
+
+          <span class="wire" aria-hidden="true"></span>
+
+          <div>
+            <p class="col-label">after</p>
+            <div class="box mint">
+              <svg class="cat perched" viewBox="0 0 12 11" aria-hidden="true"><use href="#cat"/></svg>
+              <h3>one chat</h3><p>lives in every product and asks before it changes anything</p>
+            </div>
+            <span class="wire down" aria-hidden="true"></span>
+            <div class="box blue"><h3>tool gateway</h3><p>finds the right tools for the question, checked as the signed-in user</p></div>
+            <span class="wire down" aria-hidden="true"></span>
+            <div class="box"><h3>every product's tools</h3><p class="chips"><span class="chip">product a</span><span class="chip">product b</span><span class="chip">and the rest</span></p></div>
+          </div>
+        </figure>
+        <p class="dg-caption">Before, each product had its own chat, and its tools only worked inside that one app. I wrote the plan to fold about seven of them into one. Now someone who uses a few Blackbaud products can reach every tool they're allowed to in one conversation.</p>
+      </div>
+      <div class="dg-panel" role="tabpanel" id="panel-tool" aria-labelledby="tab-tool" hidden>
+        <figure class="life">
+          <div class="box"><p class="step">01 · build</p><h3>a team builds a tool</h3><p>in its own service</p></div>
+          <span class="wire" aria-hidden="true"></span>
+          <div class="box"><p class="step">02 · register</p><h3>one catalog</h3><p>registered once and tried out in preview</p></div>
+          <span class="wire" aria-hidden="true"></span>
+          <div class="box yellow">
+            <svg class="cat perched" viewBox="0 0 12 11" aria-hidden="true"><use href="#cat"/></svg>
+            <p class="step">03 · the gate</p><h3>evals</h3><p>at least three: should the chat use this tool for this question, or not?</p>
+          </div>
+          <span class="wire" aria-hidden="true"></span>
+          <div class="box mint"><p class="step">04 · live</p><h3>everywhere at once</h3><p>in the chat and in Claude, ChatGPT and Copilot</p></div>
+          <span class="wire down only-narrow" aria-hidden="true"></span>
+          <div class="nightly"><h3>every night</h3><p>the evals run again, and a regression pings the team that owns the tool</p></div>
+        </figure>
+        <p class="dg-caption">Product teams don't have to wait on my team to ship a tool. They register it and back it with evals, and once it's promoted it shows up in the chat and every outside assistant at the same time. Then the evals keep running every night.</p>
+      </div>
+      <div class="dg-panel" role="tabpanel" id="panel-evidence" aria-labelledby="tab-evidence" hidden>
+        <figure class="ev">
+          <div class="box"><p class="step">every AI system</p><h3>a System Card</h3><p>no card, no access to the platform's AI services</p></div>
+          <span class="wire" aria-hidden="true"></span>
+          <div class="stack">
+            <div class="box"><h3>model calls</h3></div>
+            <div class="box"><h3>tool calls</h3></div>
+            <div class="box"><h3>what people do</h3><p>questions, confirms and feedback</p></div>
+          </div>
+          <span class="wire" aria-hidden="true"></span>
+          <div class="box peach">
+            <svg class="cat perched" viewBox="0 0 12 11" aria-hidden="true"><use href="#cat"/></svg>
+            <h3>one place</h3><p>all of it tied together by one conversation id</p><p class="chips"><span class="chip">Databricks</span></p>
+          </div>
+          <span class="wire" aria-hidden="true"></span>
+          <div class="stack">
+            <div class="box"><h3>evals</h3><p>decide what reaches production</p></div>
+            <div class="box"><h3>monitoring</h3></div>
+            <div class="box"><h3>governance</h3><p>evidence aligned to the NIST AI RMF</p></div>
+          </div>
+        </figure>
+        <p class="dg-caption">Seven teams were each building their own slice of this, so we built it once on the platform instead. On the chat, 96% of tool calls trace back to the exact turn that made them.</p>
+      </div>
+    </div>
   </section>
 
   <!-- Platform: follow one request -->
@@ -121,7 +249,7 @@
           <span class="node" aria-hidden="true"></span>
           <p class="step">05 · agents</p>
           <h3>Agents take the long jobs</h3>
-          <p>Bigger work runs as agents on Microsoft Foundry, with Temporal keeping long workflows on track. We took it from one region to four so Blackbaud's fundraising agent could launch internationally.</p>
+          <p>Bigger work runs as agents built on Semantic Kernel, with Temporal keeping long workflows on track. We took it from one region to four so Blackbaud's fundraising agent could launch internationally.</p>
           <span class="chip">171K agent runs in 60 days</span>
         </li>
         <li class="stop">

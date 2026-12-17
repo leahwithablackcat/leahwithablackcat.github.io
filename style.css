@@ -153,6 +153,85 @@ blockquote p { margin: 0; color: var(--ink) !important; font: 500 15.5px/1.55 va
 .card-body h3 { margin: 0 0 8px; font-size: 20px; }
 .card-body p { margin: 0; font-size: 15.5px; color: var(--muted); }
 
+/* ---------- platform diagrams ---------- */
+
+/* Four diagrams behind tabs, drawn from the site's own pieces: ink outlines, hard shadows, pastel fills,
+   the walkthrough's dashed wire and the footer's pixel cat. */
+
+.dg { padding: 40px 44px 36px; }
+.dg-intro { max-width: 40em; }
+.dg-intro p:last-child { color: var(--muted); }
+
+.dg-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.dg-tabs button { padding: 6px 14px; border: 2px solid var(--ink); border-radius: 6px; background: #fff; box-shadow: 2px 2px 0 var(--ink); color: var(--ink); font: 600 13.5px var(--mono); cursor: pointer; }
+.dg-tabs button:hover { background: var(--lav-soft); }
+.dg-tabs button[aria-selected="true"] { background: var(--mint); transform: translate(1px, 1px); box-shadow: 1px 1px 0 var(--ink); }
+
+.dg-panel { margin-top: 18px; padding: 28px 24px 22px; border: 2px dashed #c9cbe0; border-radius: 10px; background: #fcfcff; }
+.dg-caption { max-width: 44em; margin: 22px 0 0; font-size: 15.5px; color: var(--muted); }
+
+.box { position: relative; padding: 10px 14px 12px; border: 2px solid var(--ink); border-radius: 8px; background: #fff; box-shadow: 3px 3px 0 var(--ink); }
+.box + .box { margin-top: 12px; }
+.box h3 { margin: 0 0 2px; font-size: 16px; }
+.box p { margin: 0; font-size: 14px; line-height: 1.45; color: var(--muted); }
+.box .step { margin: 0 0 2px; font: 600 11.5px var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--green); }
+.box.mint { background: var(--mint-soft); }
+.box.blue { background: #eef5ff; }
+.box.yellow { background: #fff8de; }
+.box.peach { background: var(--peach-soft); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px !important; }
+.chips .chip { font-size: 12px; padding: 1px 8px; }
+
+.col-label { margin: 0 0 10px; font: 600 12px var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--green); }
+
+/* Wires: dashed lines with an arrowhead, left to right by default, top to bottom with .down. */
+.wire { position: relative; height: 0; margin: 0 6px; border-top: 2px dashed var(--ink); }
+.wire::after { content: ""; position: absolute; right: -4px; top: -8px; border: 7px solid transparent; border-left: 9px solid var(--ink); border-right: 0; }
+.wire.down { display: block; width: 0; height: 30px; margin: 8px auto; border-top: 0; border-left: 2px dashed var(--ink); }
+.wire.down::after { right: auto; left: -8px; top: auto; bottom: -4px; border: 7px solid transparent; border-top: 9px solid var(--ink); border-bottom: 0; }
+.only-narrow { display: none !important; }
+
+/* The cat perches on one box per diagram and hops now and then. */
+.cat.perched { position: absolute; top: -25px; right: 16px; width: 30px; height: 28px; animation: hop 5s steps(1) infinite; }
+.box .cat.perched { top: -27px; right: 12px; }
+@keyframes hop { 0%, 88%, 100% { transform: translateY(0); } 90%, 94% { transform: translateY(-5px); } }
+@media (prefers-reduced-motion: reduce) { .cat.perched { animation: none; } }
+
+/* Big picture: three columns joined by wires, with the evidence band underneath. */
+.big { display: grid; grid-template-columns: 1fr 44px 1.2fr 44px 1fr; align-items: center; margin: 0; }
+.platform-box { position: relative; padding: 14px 14px 16px; border: 2px solid var(--ink); border-radius: 12px; background: var(--lav-soft); }
+.evidence { position: relative; grid-column: 1 / -1; margin-top: 40px; padding: 12px 16px 14px; border: 2px solid var(--ink); border-radius: 8px; background: var(--peach-soft); box-shadow: 3px 3px 0 var(--ink); text-align: center; }
+.evidence h3 { margin: 0 0 2px; font-size: 16px; }
+.evidence p { margin: 0; font-size: 14px; color: var(--muted); }
+.evidence .chips { justify-content: center; }
+.evidence::before { content: ""; position: absolute; left: 50%; top: -40px; height: 38px; border-left: 2px dashed var(--ink); }
+
+/* One chat: about seven little product windows on the left, one chat on the right. */
+.ba { display: grid; grid-template-columns: 1fr 52px 1fr; align-items: center; margin: 0; }
+.apps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.app { display: flex; flex-direction: column; gap: 5px; padding-bottom: 8px; border: 2px solid var(--ink); border-radius: 6px; background: #fff; box-shadow: 2px 2px 0 var(--ink); overflow: hidden; }
+.app-bar { display: flex; gap: 3px; padding: 4px 6px; background: var(--lav); border-bottom: 2px solid var(--ink); }
+.app-bar i { width: 6px; height: 6px; border: 1.5px solid var(--ink); border-radius: 50%; background: #fff; }
+.bubble, .app-tools { align-self: center; padding: 0 6px; border: 1.5px solid var(--ink); font: 500 11px/1.5 var(--mono); }
+.bubble { border-radius: 8px 8px 8px 2px; background: var(--mint-soft); }
+.app-tools { border-radius: 3px; background: var(--yellow); }
+.side-note { margin: 12px 0 0; font-size: 14px; color: var(--muted); }
+
+/* A tool's life: four steps in a row, with the nightly loop under steps 3 and 4 feeding back into the gate. */
+.life { display: grid; grid-template-columns: 1fr 36px 1fr 36px 1.15fr 36px 1fr; margin: 0; }
+.life > .wire:not(.down) { align-self: center; }
+.nightly { position: relative; grid-column: 5 / 8; margin-top: 38px; padding: 10px 16px 12px; border: 2px dashed var(--ink); border-radius: 10px; background: var(--lav-soft); text-align: center; }
+.nightly h3 { margin: 0 0 2px; font-size: 16px; }
+.nightly p { margin: 0; font-size: 14px; color: var(--muted); }
+.nightly::before, .nightly::after { content: ""; position: absolute; top: -38px; height: 34px; border-left: 2px dashed var(--ink); }
+.nightly::before { left: 25%; }
+.nightly::after { right: 24%; }
+.nightly h3::before { content: ""; position: absolute; left: calc(25% - 6px); top: -42px; border: 7px solid transparent; border-bottom: 9px solid var(--ink); border-top: 0; }
+
+/* Evidence: system card, what gets recorded, one place, what it's used for. */
+.ev { display: grid; grid-template-columns: 1fr 36px 1fr 36px 1fr 36px 1fr; align-items: center; margin: 0; }
+.stack .box + .box { margin-top: 10px; }
+
 /* ---------- before Blackbaud ---------- */
 
 .history { padding: 34px 44px 30px; }
@@ -186,4 +265,18 @@ blockquote p { margin: 0; color: var(--ink) !important; font: 500 15.5px/1.55 va
   .public, .history { padding-left: 24px; padding-right: 24px; }
   .roles li { grid-template-columns: 1fr; gap: 4px; }
   .roles h3 span { display: block; margin: 2px 0 0; }
+
+  /* Diagrams stack into one column and every wire points down. */
+  .dg { padding: 28px 24px; }
+  .dg-panel { padding: 22px 16px 18px; }
+  .big, .ba, .life, .ev { grid-template-columns: 1fr; }
+  .wire { justify-self: center; width: 0; height: 34px; margin: 10px auto; border-top: 0; border-left: 2px dashed var(--ink); }
+  .wire::after { right: auto; left: -8px; top: auto; bottom: -4px; border: 7px solid transparent; border-top: 9px solid var(--ink); border-bottom: 0; }
+  .only-narrow { display: block !important; }
+  .platform-box { margin-top: 14px; }
+  .evidence { margin-top: 30px; }
+  .evidence::before { top: -30px; height: 28px; }
+  .nightly { grid-column: auto; margin-top: 0; }
+  .nightly::before, .nightly::after, .nightly h3::before { display: none; }
+  .ba > div:last-child { margin-top: 4px; }
 }

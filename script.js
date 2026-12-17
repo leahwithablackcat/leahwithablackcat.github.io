@@ -1,4 +1,4 @@
-// Two small animations. Both stay still when the visitor has asked for reduced motion.
+// Two small animations and the diagram tabs. The animations stay still when the visitor has asked for reduced motion.
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
 // Hero portrait: alternate the photo and the pixel portrait, photo first. A click swaps right away.
@@ -72,4 +72,30 @@ const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
       stop();
     }
   }, { threshold: 0.25 }).observe(document.querySelector(".journey"));
+})();
+
+// Platform diagrams: click a tab or use the arrow keys to switch, following the WAI-ARIA tabs pattern.
+(function diagramTabs() {
+  const tabs = [...document.querySelectorAll('.dg-tabs [role="tab"]')];
+  if (!tabs.length) return;
+
+  function select(tab) {
+    tabs.forEach((t) => {
+      const on = t === tab;
+      t.setAttribute("aria-selected", String(on));
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+    });
+  }
+
+  tabs.forEach((tab, i) => {
+    tab.addEventListener("click", () => select(tab));
+    tab.addEventListener("keydown", (e) => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (!step) return;
+      const next = tabs[(i + step + tabs.length) % tabs.length];
+      select(next);
+      next.focus();
+    });
+  });
 })();
