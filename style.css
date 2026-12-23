@@ -13,7 +13,7 @@
   --purple: #d8c4ff;
   --blue: #c4ddff;
   --yellow: #ffe9a8;
-  --green: #2f8a62;
+  --green: #257350; /* dark enough for WCAG AA on white and on every pastel fill */
   --mono: "IBM Plex Mono", ui-monospace, monospace;
   --sans: Inter, system-ui, sans-serif;
 }
@@ -83,7 +83,7 @@ h2 { margin: 0 0 18px; font-size: 34px; letter-spacing: -.02em; }
 h1 { margin: 0 0 12px; font-size: 50px; letter-spacing: -.02em; }
 .tag { display: inline-block; margin: 0 0 18px; padding: 2px 10px; background: var(--mint); font: 600 16px var(--mono); }
 .lede { margin: 0 0 16px; max-width: 32em; color: var(--muted); }
-.status { margin: 0 0 24px; font: 500 14px var(--mono); }
+.status { margin: 0 0 24px; font: 500 13.5px/1.6 var(--mono); }
 .status b { color: var(--green); }
 
 .portrait { justify-self: end; margin: 0; padding: 10px; border: 2px solid var(--ink); border-radius: 8px; background: var(--blue); box-shadow: 4px 4px 0 var(--ink); }
@@ -93,18 +93,27 @@ h1 { margin: 0 0 12px; font-size: 50px; letter-spacing: -.02em; }
 .swap img.is-shown { opacity: 1; }
 .swap .photo { object-position: center 30%; }
 .swap .pixel { object-position: top; }
-.portrait figcaption { margin-top: 8px; font: 500 12px var(--mono); text-align: center; }
+.portrait figcaption { display: flex; justify-content: center; align-items: center; gap: 10px; min-height: 26px; margin-top: 8px; font: 500 12px var(--mono); }
+.pause { min-height: 26px; padding: 2px 8px; border: 2px solid var(--ink); border-radius: 5px; background: #fff; color: var(--ink); font: 500 12px var(--mono); cursor: pointer; }
+.pause:hover { background: var(--lav-soft); }
 
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 26px; }
 .stat { padding: 16px 20px; border: 2px solid var(--ink); border-radius: 8px; background: #fff; box-shadow: 4px 4px 0 var(--ink); }
 .stat b { display: block; font: 700 28px var(--mono); }
-.stat span { font-size: 14px; color: var(--muted); }
+.stat span { display: block; font-size: 14px; line-height: 1.4; color: var(--muted); }
+
+/* A teammate's words, sitting with the numbers above it. */
+.praise { margin-top: 18px; }
+.praise figure { margin: 0; padding: 20px 24px; border: 2px solid var(--ink); border-radius: 8px; background: var(--lav-soft); box-shadow: 4px 4px 0 var(--ink); }
+.praise blockquote { margin: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+.praise blockquote p { font-size: 18px; line-height: 1.45; }
+.praise figcaption { margin-top: 8px; font: 500 13px var(--mono); color: var(--muted); }
 
 /* ---------- platform: follow one request ---------- */
 
 .platform { display: grid; grid-template-columns: 1fr 1.35fr; gap: 48px; padding: 40px 44px; }
 .platform-intro { align-self: start; position: sticky; top: 24px; }
-.platform-intro p { color: var(--muted); }
+.platform-intro p:not(.kicker) { color: var(--muted); }
 blockquote { margin: 0 0 20px; padding: 16px 20px; border: 2px solid var(--ink); border-radius: 8px; background: var(--yellow); box-shadow: 3px 3px 0 var(--ink); }
 blockquote p { margin: 0; color: var(--ink) !important; font: 500 15.5px/1.55 var(--mono); }
 
@@ -122,7 +131,7 @@ blockquote p { margin: 0; color: var(--ink) !important; font: 500 15.5px/1.55 va
 .stop.databricks .node { background: var(--peach); }
 .stop.databricks .chip { background: var(--peach); }
 
-/* The request's current position; script.js moves it down the list. */
+/* The request's current position; script.js moves it down the list as the visitor scrolls. */
 .stop.is-active { background: var(--mint-soft); }
 .stop.is-active .node { background: var(--mint); box-shadow: 2px 2px 0 var(--ink); }
 
@@ -194,11 +203,12 @@ blockquote p { margin: 0; color: var(--ink) !important; font: 500 15.5px/1.55 va
 .wire.down::after { right: auto; left: -8px; top: auto; bottom: -4px; border: 7px solid transparent; border-top: 9px solid var(--ink); border-bottom: 0; }
 .only-narrow { display: none !important; }
 
-/* The cat perches on one box per diagram and hops now and then. */
-.cat.perched { position: absolute; top: -25px; right: 16px; width: 30px; height: 28px; animation: hop 5s steps(1) infinite; }
+/* The cat perches on one box per diagram and hops twice when it comes into view (script.js adds is-hopping). */
+.cat.perched { position: absolute; top: -25px; right: 16px; width: 30px; height: 28px; }
+.cat.perched.is-hopping { animation: hop 2.4s steps(1) 2; }
 .box .cat.perched { top: -27px; right: 12px; }
 @keyframes hop { 0%, 88%, 100% { transform: translateY(0); } 90%, 94% { transform: translateY(-5px); } }
-@media (prefers-reduced-motion: reduce) { .cat.perched { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .cat.perched.is-hopping { animation: none; } }
 
 /* Big picture: three columns joined by wires, with the evidence band underneath. */
 .big { display: grid; grid-template-columns: 1fr 44px 1.2fr 44px 1fr; align-items: center; margin: 0; }
@@ -229,7 +239,7 @@ blockquote p { margin: 0; color: var(--ink) !important; font: 500 15.5px/1.55 va
 .nightly::before, .nightly::after { content: ""; position: absolute; top: -38px; height: 34px; border-left: 2px dashed var(--ink); }
 .nightly::before { left: 25%; }
 .nightly::after { right: 24%; }
-.nightly h3::before { content: ""; position: absolute; left: calc(25% - 6px); top: -42px; border: 7px solid transparent; border-bottom: 9px solid var(--ink); border-top: 0; }
+.nightly h3::before { content: ""; position: absolute; left: calc(25% - 6px); top: -37px; border: 7px solid transparent; border-bottom: 9px solid var(--ink); border-top: 0; }
 
 /* Evidence: system card, what gets recorded, one place, what it's used for. */
 .ev { display: grid; grid-template-columns: 1fr 36px 1fr 36px 1fr 36px 1fr; align-items: center; margin: 0; }
@@ -257,9 +267,16 @@ blockquote p { margin: 0; color: var(--ink) !important; font: 500 15.5px/1.55 va
 /* ---------- small screens ---------- */
 
 @media (max-width: 860px) {
-  .wrap { padding: 0 20px; }
+  .wrap { padding-left: 20px; padding-right: 20px; }
   .hero, .platform { grid-template-columns: 1fr; gap: 28px; padding: 28px 24px; }
   .portrait { justify-self: center; order: -1; }
+  /* On a phone, the status line and buttons come before the longer intro. */
+  .hero-text { display: flex; flex-direction: column; align-items: flex-start; }
+  .hero-text .lede { order: 1; }
+  .hero-text .lede:last-of-type { margin-bottom: 0; }
+  .hero-text .status { margin-bottom: 16px; }
+  .hero-text .buttons { gap: 8px; margin-bottom: 24px; }
+  .hero-text .btn { padding: 10px; font-size: 13px; }
   .swap { width: 240px; height: 288px; }
   h1 { font-size: 38px; }
   h2 { font-size: 28px; }

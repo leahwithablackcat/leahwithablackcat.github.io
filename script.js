@@ -1,16 +1,20 @@
-// Two small animations and the diagram tabs. The animations stay still when the visitor has asked for reduced motion.
+// Small bits of motion and the diagram tabs. Nothing moves on its own for more than five seconds
+// unless the visitor can pause it, and nothing does if they've asked for reduced motion.
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
-// Hero portrait: alternate the photo and the pixel portrait, photo first. A click swaps right away.
+// Hero portrait: alternate the photo and the pixel portrait, photo first. A click on the portrait
+// swaps right away, and the pause button stops the alternating.
 (function portraitSwap() {
   const swap = document.querySelector(".swap");
   if (!swap) return;
   const portraits = [...swap.querySelectorAll("img")];
-  const caption = document.querySelector(".portrait figcaption");
+  const fileName = document.querySelector(".portrait .file");
+  const pauseButton = document.querySelector(".portrait .pause");
   const names = ["leah.jpg", "leah_pixel.png"];
   const SWAP_EVERY_MS = 6000;
   let shown = 0;
   let timer = null;
+  let paused = reduceMotion.matches;
 
   function show(index) {
     shown = index;
@@ -18,60 +22,42 @@ const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
       img.classList.toggle("is-shown", i === index);
       img.setAttribute("aria-hidden", String(i !== index));
     });
-    caption.textContent = names[index];
+    fileName.textContent = names[index];
   }
 
   function restart() {
     clearInterval(timer);
-    if (!reduceMotion.matches) {
-      timer = setInterval(() => show((shown + 1) % portraits.length), SWAP_EVERY_MS);
-    }
+    if (!paused) timer = setInterval(() => show((shown + 1) % portraits.length), SWAP_EVERY_MS);
+    pauseButton.textContent = paused ? "play" : "pause";
+    pauseButton.setAttribute("aria-label", paused ? "Play portrait swap" : "Pause portrait swap");
   }
 
   swap.addEventListener("click", () => {
     show((shown + 1) % portraits.length);
     restart();
   });
+  pauseButton.addEventListener("click", () => {
+    paused = !paused;
+    restart();
+  });
+  pauseButton.hidden = false;
   restart();
 })();
 
-// "Follow one request": walk a highlight down the stops while the section is on screen.
-// Hovering or focusing a stop holds the highlight there.
+// "Follow one request": highlight the stop that's at the middle of the screen as the visitor scrolls.
 (function requestWalk() {
-  const stops = [...document.querySelectorAll(".journey .stop")];
-  if (!stops.length || reduceMotion.matches) return;
-  const STEP_MS = 2200;
-  let current = 0;
-  let timer = null;
+  const middle = new IntersectionObserver((entries) => {
+    entries.forEach((e) => e.target.classList.toggle("is-active", e.isIntersecting));
+  }, { rootMargin: "-50% 0px -50% 0px" });
+  document.querySelectorAll(".journey .stop").forEach((stop) => middle.observe(stop));
+})();
 
-  function activate(index) {
-    current = index;
-    stops.forEach((stop, i) => stop.classList.toggle("is-active", i === index));
-  }
-
-  function start() {
-    stop();
-    timer = setInterval(() => activate((current + 1) % stops.length), STEP_MS);
-  }
-
-  function stop() {
-    clearInterval(timer);
-    timer = null;
-  }
-
-  stops.forEach((el, i) => {
-    el.addEventListener("mouseenter", () => { stop(); activate(i); });
-    el.addEventListener("mouseleave", start);
+// The pixel cat hops when it scrolls into view or its tab opens, then sits still.
+(function catHop() {
+  const inView = new IntersectionObserver((entries) => {
+    entries.forEach((e) => e.target.classList.toggle("is-hopping", e.isIntersecting));
   });
-
-  new IntersectionObserver(([entry]) => {
-    if (entry.isIntersecting) {
-      activate(current);
-      start();
-    } else {
-      stop();
-    }
-  }, { threshold: 0.25 }).observe(document.querySelector(".journey"));
+  document.querySelectorAll(".cat.perched").forEach((cat) => inView.observe(cat));
 })();
 
 // Platform diagrams: click a tab or use the arrow keys to switch, following the WAI-ARIA tabs pattern.
